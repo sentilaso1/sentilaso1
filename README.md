@@ -16,6 +16,6 @@ Python · SQL · PySpark · dbt · Airflow · Iceberg · Trino · ClickHouse · 
 
 ## Certifications
 
-AWS Certified Solutions Architect – Associate · [AWS Data Lakehouse Demonstrated](https://www.credly.com/badges/a7d0753c-0e94-4d71-8a5c-6d18a8f58278) · IBM Data Engineering Professional Certificate
+AWS Certified Solutions Architect – Associate · [AWS Data Lakehouse Demonstrated](https://www.credly.com/badges/a7d0753c-0e94-4d71-8a5c-6d18a8f58278) · [AWS Data Streaming Demonstrated](https://www.credly.com/badges/f9f266c3-ad59-4471-901b-b797db70b6b8) · IBM Data Engineering Professional Certificate
 
 [LinkedIn](https://www.linkedin.com/in/duong-pham-tung-90a538362/)
